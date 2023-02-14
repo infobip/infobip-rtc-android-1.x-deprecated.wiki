@@ -1,6 +1,7 @@
 - [`static RecordingOptions.Builder builder()`](#builder)
 - [`boolean isAudio()`](#is-audio)
 - [`boolean isVideo()`](#is-video)
+
 \
 \
 <a name="builder"></a>

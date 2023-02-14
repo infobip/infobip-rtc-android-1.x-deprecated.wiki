@@ -4,6 +4,8 @@
 - [`String getDestination()`](#get-destination)
 - [`CallEventListener getCallEventListener()`](#get-call-event-listener)
 
+\
+\
 <a name="constructor"></a>
 
 ## `CallRequest(token, context, destination, callEventListener)`
@@ -57,6 +59,8 @@ CallRequest callRequest = new CallRequest(
 );
 ```
 
+\
+\
 <a name="get-token"></a>
 
 ## `getToken()`
@@ -107,6 +111,8 @@ CallRequest callRequest = new CallRequest(
 Log.d("WebRTC", "Token: " + callRequest.getToken());
 ```
 
+\
+\
 <a name="get-context"></a>
 
 ## `getContext()`
@@ -157,6 +163,8 @@ CallRequest callRequest = new CallRequest(
 Log.d("WebRTC", "Context: " + callRequest.getContext());
 ```
 
+\
+\
 <a name="get-destination"></a>
 
 ## `getDestination()`
@@ -207,6 +215,8 @@ CallRequest callRequest = new CallRequest(
 Log.d("WebRTC", "Destination: " + callRequest.getDestination());
 ```
 
+\
+\
 <a name="get-call-event-listener"></a>
 
 ## `getCallEventListener()`

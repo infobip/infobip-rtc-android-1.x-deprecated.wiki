@@ -1,5 +1,6 @@
 - [`static VideoOptions.Builder builder()`](#builder)
 - [`VideoOptions.CameraOrientation getCameraOrientation()`](#get-camera-orientation)
+
 \
 \
 <a name="builder"></a>
@@ -46,8 +47,8 @@ Getter for `cameraOrientation` field.
 ### Example
 
 ```java
-VideoOptions.CameraOrientation cameraOrientation = VideoOptions.builder()
-                                                   .cameraOrientation(VideoOptions.CameraOrientation.FRONT)
-                                                   .build()
-                                                   .getCameraOrientation();
+VideoOptions videoOptions = VideoOptions.builder()
+        .cameraOrientation(VideoOptions.CameraOrientation.FRONT)
+        .build();
+VideoOptions.CameraOrientation cameraOrientation = videoOptions.getCameraOrientation();
 ```

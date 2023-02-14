@@ -5,6 +5,8 @@
 - [`Context getContext()`](#get-context)
 - [`CallEventListener getCallEventListener()`](#get-call-event-listener)
 
+\
+\
 <a name="constructor"></a>
 
 ## `CallConversationsRequest(token, context, callEventListener)`
@@ -56,6 +58,8 @@ CallConversationsRequest callConversationsRequest = new CallConversationsRequest
 );
 ```
 
+\
+\
 <a name="get-token"></a>
 
 ## `getToken()`
@@ -106,6 +110,8 @@ CallConversationsRequest callConversationsRequest = new CallConversationsRequest
 Log.d("WebRTC", "Token: " + callConversationsRequest.getToken());
 ```
 
+\
+\
 <a name="get-context"></a>
 
 ## `getContext()`
@@ -156,6 +162,8 @@ CallConversationsRequest callConversationsRequest = new CallConversationsRequest
 Log.d("WebRTC", "Context: " + callConversationsRequest.getContext());
 ```
 
+\
+\
 <a name="get-call-event-listener"></a>
 
 ## `getCallEventListener()`

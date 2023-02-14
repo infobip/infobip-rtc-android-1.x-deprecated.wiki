@@ -4,6 +4,7 @@
 - [`void onRinging(CallRingingEvent callRingingEvent)`](#on-ringing)
 - [`void onEarlyMedia(CallEarlyMediaEvent callEarlyMediaEvent)`](#on-early-media)
 - [`void onUpdated(CallUpdatedEvent callUpdatedEvent)`](#on-updated)
+
 \
 \
 <a name="on-established"></a>
@@ -21,6 +22,7 @@ Method that fires when call between two parties is established and media starts 
 ### Returns
 
 - `none`
+
 \
 \
 <a name="on-hangup"></a>
@@ -38,6 +40,7 @@ Method that fires when call that was established hangs up successfully.
 ### Returns
 
 - `none`
+
 \
 \
 <a name="on-error"></a>
@@ -55,6 +58,7 @@ Method that fires when call fails with an error before it was established.
 ### Returns
 
 - `none`
+
 \
 \
 <a name="on-ringing"></a>
@@ -72,6 +76,7 @@ Method that fires when outgoing call starts ringing at other party's device.
 ### Returns
 
 - `none`
+
 \
 \
 <a name="on-early-media"></a>
@@ -89,6 +94,7 @@ Method that fires when there is a ringback tone from the other side. It is used 
 ### Returns
 
 - `none`
+
 \
 \
 <a name="on-updated"></a>

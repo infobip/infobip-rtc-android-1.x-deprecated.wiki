@@ -2,6 +2,8 @@
 - [`String getDisplayName()`](#get-display-name)
 - [`boolean isMuted()`](#is-muted)
 
+\
+\
 <a name="get-identity"></a>
 
 ## `getIdentity()`
@@ -28,6 +30,8 @@ ConferenceUser conferenceUser = conferenceUsers.get(0);
 String identity = conferenceUser.getIdentity();
 ```
 
+\
+\
 <a name="get-display-name"></a>
 
 ## `getDisplayName()`
@@ -54,6 +58,8 @@ ConferenceUser conferenceUser = conferenceUsers.get(0);
 String displayName = conferenceUser.getDisplayName();
 ```
 
+\
+\
 <a name="is-muted"></a>
 
 ## `isMuted()`

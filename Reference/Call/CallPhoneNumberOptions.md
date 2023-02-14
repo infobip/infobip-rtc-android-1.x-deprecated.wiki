@@ -2,6 +2,8 @@
 - [`String getFrom()`](#get-from)
 - [`RecordingOptions getRecordingOptions()`](#get-recording-options)
 
+\
+\
 <a name="builder"></a>
 
 ## `static builder()`

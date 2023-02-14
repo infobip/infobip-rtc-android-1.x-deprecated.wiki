@@ -6,6 +6,8 @@
 - [`void onUserUnmuted(UserUnmutedEvent userUnmutedEvent)`](#on-user-unmuted)
 - [`void onError(ErrorEvent errorEvent)`](#on-error)
 
+\
+\
 <a name="on-joined"></a>
 
 ## `onJoined(joinedEvent)`
@@ -34,6 +36,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="on-left"></a>
 
 ## `onLeft(leftEvent)`
@@ -62,6 +66,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="on-user-joined"></a>
 
 ## `onUserJoined(userJoinedEvent)`
@@ -89,6 +95,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="on-user-left"></a>
 
 ## `onUserLeft(userLeftEvent)`
@@ -116,6 +124,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="on-user-muted"></a>
 
 ## `onUserMuted(userMutedEvent)`
@@ -143,6 +153,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="on-user-unmuted"></a>
 
 ## `onUserUnmuted(userUnmutedEvent)`
@@ -170,6 +182,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="on-error"></a>
 
 ## `onError(errorEvent)`

@@ -1,11 +1,10 @@
-## `enum NetworkQuality`
-
 - [`BAD`](#bad)
 - [`POOR`](#poor)
 - [`FAIR`](#fair)
 - [`GOOD`](#good)
 - [`EXCELLENT`](#excellent)
 - [`int getScore()`](#get-score)
+
 \
 \
 <a name="bad"></a>
@@ -15,6 +14,7 @@
 ### Description
 
 The lowest value network quality can have. The score value of this enum member is 1.
+
 \
 \
 <a name="poor"></a>
@@ -24,6 +24,7 @@ The lowest value network quality can have. The score value of this enum member i
 ### Description
 
 The score value of this enum member is 2.
+
 \
 \
 <a name="fair"></a>
@@ -33,6 +34,7 @@ The score value of this enum member is 2.
 ### Description
 
 The score value of this enum member is 3.
+
 \
 \
 <a name="good"></a>
@@ -42,6 +44,7 @@ The score value of this enum member is 3.
 ### Description
 
 The score value of this enum member is 4.
+
 \
 \
 <a name="excellent"></a>
@@ -52,6 +55,8 @@ The score value of this enum member is 4.
 
 The highest value network quality can have. The score value of this enum member is 5.
 
+\
+\
 <a name="get-score"></a>
 
 ## `getScore()`

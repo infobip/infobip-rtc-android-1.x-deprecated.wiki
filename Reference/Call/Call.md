@@ -26,6 +26,7 @@
 - [`boolean hasScreenShare()`](#has-screen-share)
 - [`void cameraOrientation(VideoOptions.CameraOrientation cameraOrientation`](#set-camera-orientation)
 - [`VideoOptions.CameraOrientation cameraOrientation()`](#get-camera-orientation)
+
 \
 \
 <a name="id"></a>

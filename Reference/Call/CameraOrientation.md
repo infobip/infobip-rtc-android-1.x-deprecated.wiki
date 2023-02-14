@@ -1,6 +1,8 @@
 - [`FRONT`](#front)
 - [`BACK`](#back)
 
+\
+\
 <a name="front"></a>
 
 ## `FRONT`
@@ -9,6 +11,8 @@
 
 Front camera orientation.
 
+\
+\
 <a name="back"></a>
 
 ## `BACK`

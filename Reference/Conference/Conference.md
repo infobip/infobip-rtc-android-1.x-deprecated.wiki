@@ -12,6 +12,8 @@
 - [`Date joinTime()`](#join-time)
 - [`Date endTime()`](#end-time)
 
+\
+\
 <a name="id"></a>
 
 ## `id()`
@@ -39,6 +41,8 @@ Conference conference = InfobipRTC.joinConference(conferenceRequest);
 Toast.makeText(getApplicationContext(), String.format("Conference ID: %s", conference.id()), Toast.LENGTH_LONG).show();
 ```
 
+\
+\
 <a name="status"></a>
 
 ## `status()`
@@ -62,6 +66,8 @@ Conference conference = InfobipRTC.getActiveConference();
 Toast.makeText(getApplicationContext(), String.format("Conference status: %s", conference.status()), Toast.LENGTH_LONG).show();
 ```
 
+\
+\
 <a name="leave"></a>
 
 ## `leave()`
@@ -93,6 +99,8 @@ Conference conference = InfobipRTC.joinConference(conferenceRequest);
 conference.leave();
 ```
 
+\
+\
 <a name="set-event-listener"></a>
 
 ## `setEventListener(conferenceEventListener)`
@@ -153,6 +161,8 @@ conference.setEventListener(new ConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="get-event-listener"></a>
 
 ## `getEventListener()`
@@ -184,6 +194,8 @@ Conference conference = InfobipRTC.joinConference(conferenceRequest);
 ConferenceEventListener conferenceEventListener = conference.getEventListener();
 ```
 
+\
+\
 <a name="mute"></a>
 
 ## `mute(shouldMute)`
@@ -207,6 +219,8 @@ Controls whether the user's audio in the conference call should be muted after t
 conference.mute(true);
 ```
 
+\
+\
 <a name="speakerphone"></a>
 
 ## `speakerphone(enabled)`
@@ -230,6 +244,8 @@ Controls whether the audio should be played on the speakerphone. Disabled by def
 conference.speakerphone(true);
 ```
 
+\
+\
 <a name="muted"></a>
 
 ## `muted()`
@@ -255,6 +271,8 @@ Conference conference = InfobipRTC.getActiveConference();
 conference.mute(!conference.muted());
 ```
 
+\
+\
 <a name="is-speakerphone"></a>
 
 ## `speakerphone()`
@@ -280,6 +298,8 @@ Conference conference = InfobipRTC.getActiveConference();
 conference.speakerphone(!conference.speakerphone());
 ```
 
+\
+\
 <a name="start-time"></a>
 
 ## `startTime()`
@@ -310,6 +330,8 @@ Conference conference = InfobipRTC.joinConference(conferenceRequest);
 Toast.makeText(getApplicationContext(), String.format("Start time: %s", conference.startTime()), Toast.LENGTH_LONG).show();
 ```
 
+\
+\
 <a name="join-time"></a>
 
 ## `joinTime()`
@@ -344,6 +366,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="end-time"></a>
 
 ## `endTime()`
@@ -384,6 +408,8 @@ conference.setEventListener(new DefaultConferenceEventListener() {
 });
 ```
 
+\
+\
 <a name="users"></a>
 
 ## `List<ConferenceUser> users()`

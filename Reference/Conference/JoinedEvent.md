@@ -1,5 +1,7 @@
 - [`List<User> getUsers()`](#get-users)
 
+\
+\
 <a name="get-users"></a>
 
 ## `List<User> getUsers()`

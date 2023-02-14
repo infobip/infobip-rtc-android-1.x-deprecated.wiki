@@ -5,6 +5,8 @@
 - [`FINISHING`](#finishing)
 - [`FINISHED`](#finished)
 
+\
+\
 <a name="initializing"></a>
 
 ## `INITIALIZING`
@@ -13,6 +15,8 @@
 
 Call is being created
 
+\
+\
 <a name="calling"></a>
 
 ## `CALLING`
@@ -21,6 +25,8 @@ Call is being created
 
 Creating peer connection with remote user.
 
+\
+\
 <a name="ringing"></a>
 
 ## `RINGING`
@@ -29,6 +35,8 @@ Creating peer connection with remote user.
 
 Call is ringing on a remote device.
 
+\
+\
 <a name="established"></a>
 
 ## `ESTABLISHED`
@@ -37,6 +45,8 @@ Call is ringing on a remote device.
 
 Call accepted and established.
 
+\
+\
 <a name="finishing"></a>
 
 ## `FINISHING`
@@ -45,6 +55,8 @@ Call accepted and established.
 
 Ending call.
 
+\
+\
 <a name="finished"></a>
 
 ## `FINISHED`

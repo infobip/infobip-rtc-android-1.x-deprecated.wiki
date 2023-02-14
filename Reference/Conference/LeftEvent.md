@@ -1,5 +1,7 @@
 - [`ErrorCode getErrorCode()`](#get-error-code)
 
+\
+\
 <a name="get-error-code"></a>
 
 ## `getErrorCode()`

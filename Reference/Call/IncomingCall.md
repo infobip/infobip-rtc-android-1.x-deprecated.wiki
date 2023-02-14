@@ -4,6 +4,8 @@
 - [`void accept(CallOptions callOptions)`](#accept-with-call-options)
 - [`void decline()`](#decline)
 
+\
+\
 <a name="accept"></a>
 
 ## `accept()`
@@ -35,6 +37,8 @@ IncomingCallEventListener incomingCallEventListener = new IncomingCallEventListe
 ...
 ```
 
+\
+\
 <a name="accept-with-call-options"></a>
 
 ## `accept(CallOptions callOptions)`
@@ -77,6 +81,8 @@ IncomingCallEventListener incomingCallEventListener = new IncomingCallEventListe
 ...
 ```
 
+\
+\
 <a name="decline"></a>
 
 ## `decline()`

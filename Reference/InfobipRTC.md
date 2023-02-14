@@ -14,15 +14,8 @@
 - [`static Conference getActiveConference()`](#get-active-conference)
 - [`static Conference joinConference(ConferenceRequest conferenceRequest) throws MissingPermissionsException, IllegalStatusException`](#join-conference) <img src="https://img.shields.io/badge/-Early_access-yellow" height="15" />
 
-#### Calls API:
-
-- [`static ApplicationCall callApplication(CallApplicationRequest callApplicationRequest) throws MissingPermissionsException, IllegalStatusException`](#call-application) <img src="https://img.shields.io/badge/-Calls-orange" height="15" />
-- [`static ApplicationCall callApplication(CallApplicationRequest callApplicationRequest, CallOptions callOptions) throws MissingPermissionsException, IllegalStatusException`](#call-application-with-options) <img src="https://img.shields.io/badge/-Calls-orange" height="15" />
-- [`static ApplicationCall getActiveApplicationCall()`](#get-active-application-call) <img src="https://img.shields.io/badge/-Calls-orange" height="15" />
-- [`static void registerForActiveConnection(String token, Context context, IncomingApplicationCallEventListener incomingApplicationCallEventListener)`](#register-for-active-connection-application) <img src="https://img.shields.io/badge/-Calls-orange" height="15" />
-- [`static boolean isIncomingApplicationCall(Map<String, String> payload)`](#is-incoming-application-call) <img src="https://img.shields.io/badge/-Calls-orange" height="15" />
-- [`static void handleIncomingApplicationCall(Map<String, String> payload, Context context, IncomingApplicationCallEventListener incomingApplicationCallEventListener)`](#handle-incoming-application-call) <img src="https://img.shields.io/badge/-Calls-orange" height="15" />
-
+\
+\
 <a name="register-for-active-connection"></a>
 
 ## `registerForActiveConnection(token, context, incomingCallEventListener)`
@@ -64,6 +57,8 @@ InfobipRTC.registerForActiveConnection(
 );
 ```
 
+\
+\
 <a name="enable-push-notification"></a>
 
 ## `enablePushNotification(token, context)`
@@ -91,6 +86,8 @@ String token = obtainToken();
 InfobipRTC.enablePushNotification(token, getApplicationContext());
 ```
 
+\
+\
 <a name="enable-push-notification-with-result"></a>
 
 ## `enablePushNotification(token, context, listener)`
@@ -125,6 +122,8 @@ InfobipRTC.enablePushNotification(
 );
 ```
 
+\
+\
 <a name="disable-push-notification"></a>
 
 ## `disablePushNotification(token, context)`
@@ -152,6 +151,8 @@ String token = obtainToken();
 InfobipRTC.disablePushNotification(token,getApplicationContext());
 ```
 
+\
+\
 <a name="call"></a>
 
 ## `call(callRequest)`
@@ -188,6 +189,8 @@ CallRequest callRequest = new CallRequest(token, getApplicationContext(), "Alice
 OutgoingCall call = InfobipRTC.call(callRequest);
 ```
 
+\
+\
 <a name="call-with-options"></a>
 
 ## `call(callRequest, callOptions)`
@@ -246,6 +249,8 @@ CallOptions callOptions = CallOptions
 OutgoingCall call = InfobipRTC.call(callRequest, callOptions);
 ```
 
+\
+\
 <a name="call-phone-number"></a>
 
 ## `callPhoneNumber(callRequest)`
@@ -283,6 +288,8 @@ CallRequest callRequest = new CallRequest(token, getApplicationContext(), "41793
 OutgoingCall call = InfobipRTC.callPhoneNumber(callRequest);
 ```
 
+\
+\
 <a name="call-phone-number-with-options"></a>
 
 ## `callPhoneNumber(callRequest, callPhoneNumberOptions)`
@@ -342,7 +349,8 @@ CallPhoneNumberOptions callPhoneNumberOptions = CallPhoneNumberOptions
 OutgoingCall call = InfobipRTC.callPhoneNumber(callRequest, callPhoneNumberOptions);
 ```
 
-
+\
+\
 <a name="call-conversations"></a>
 
 ## `callConversations(callConversationsRequest)`
@@ -383,6 +391,8 @@ CallConversationsRequest callConversationsRequest = new CallConversationsRequest
 OutgoingCall call = InfobipRTC.callConversations(callConversationsRequest);
 ```
 
+\
+\
 <a name="call-conversations-with-options"></a>
 
 ## `callConversations(callConversationsRequest, callOptions)`
@@ -446,6 +456,8 @@ CallOptions callOptions = CallOptions
 OutgoingCall call = InfobipRTC.callConversations(callConversationsRequest, callOptions);
 ```
 
+\
+\
 <a name="is-incoming-call"></a>
 
 ## `isIncomingCall(payload)`
@@ -478,6 +490,8 @@ class FcmService extends FirebaseMessagingService {
 }
 ```
 
+\
+\
 <a name="handle-incoming-call"></a>
 
 ## `handleIncomingCall(payload, context, incomingCallEventListener)`
@@ -528,6 +542,8 @@ class FcmService extends FirebaseMessagingService {
 }
 ```
 
+\
+\
 <a name="get-active-call"></a>
 
 ## `getActiveCall()`
@@ -550,6 +566,8 @@ Get currently active call if exists.
 Call activeCall = InfobipRTC.getActiveCall();
 ```
 
+\
+\
 <a name="get-active-conference"></a>
 
 ## `getActiveConference()`
@@ -572,6 +590,8 @@ Get currently active conference if exists.
 Conference activeConference = InfobipRTC.getActiveConference();
 ```
 
+\
+\
 <a name="join-conference"></a>
 
 ## `joinConference(conferenceRequest)` <img src="https://img.shields.io/badge/-Early_access-yellow" />
@@ -614,231 +634,4 @@ ConferenceRequest conferenceRequest = new ConferenceRequest(
         new DefaultConferenceEventListener()
 );
 Conference conference = InfobipRTC.joinConference(conferenceRequest);
-```
-
-\
-\
-<a name="call-application"></a>
-
-## `static ApplicationCall callApplication(CallApplicationRequest callApplicationRequest) throws MissingPermissionsException, IllegalStatusException` <img src="https://img.shields.io/badge/-Calls-orange" />
-
-### Description
-
-Makes an outgoing application call through Infobip's Calls platform to your application.
-
-### Arguments
-
-- `callApplicationRequest`: [`CallApplicationRequest`](./CallApplicationRequest) -
-  Object containing all information needed to make an application call.
-
-### Returns
-
-- [`ApplicationCall`](./ApplicationCall) - Instance of the `ApplicationCall`.
-
-### Throws
-
-- [`MissingPermissionsException`](./MissingPermissionsException) - Error thrown when the required permission is not
-  accepted. It contains a message describing the issue.
-- [`IllegalStatusException`](./IllegalStatusException) - Error thrown when required conditions are not fulfilled. It
-  contains a message describing the issue. This exception can be thrown in the following scenarios:
-  - the internet connection is not available
-  - destination number / identity is invalid
-  - there is already a call / conference in progress
-  - token used for authentication has expired or is invalid
-  - token needed for authentication was not provided
-
-### Examples
-
-```java
-String token = obtainToken();
-CallApplicationRequest callApplicationRequest = new CallApplicationRequest(token, getApplicationContext(), "45g2gql9ay4a2blu55uk1628", new DefaultApplicationCallEventListener());
-ApplicationCall applicationCall = InfobipRTC.callApplication(callApplicationRequest);
-```
-
-\
-\
-<a name="call-application-with-options"></a>
-
-## `static ApplicationCall callApplication(CallApplicationRequest callApplicationRequest, CallOptions callOptions) throws MissingPermissionsException, IllegalStatusException` <img src="https://img.shields.io/badge/-Calls-orange" />
-
-### Description
-
-Makes an outgoing application call through Infobip's Calls platform to your application.
-
-### Arguments
-
-- `callApplicationRequest`: [`CallApplicationRequest`](./CallApplicationRequest) -
-  Object containing all information needed to make an application call.
-- `options`: [`CallOptions`](./CallOptions) - Optional additional options used to configure an application call.
-
-### Returns
-
-- [`ApplicationCall`](./ApplicationCall) - Instance of the `ApplicationCall`.
-
-### Throws
-
-- [`MissingPermissionsException`](./MissingPermissionsException) - Error thrown when the required permission is not
-  accepted. It contains a message describing the issue.
-- [`IllegalStatusException`](./IllegalStatusException) - Error thrown when required conditions are not fulfilled. It
-  contains a message describing the issue. This exception can be thrown in the following scenarios:
-  - the internet connection is not available
-  - destination number / identity is invalid
-  - there is already a call / conference in progress
-  - token used for authentication has expired or is invalid
-  - token needed for authentication was not provided
-
-### Examples
-
-```java
-String token = obtainToken();
-CallApplicationRequest callApplicationRequest = new CallApplicationRequest(token, getApplicationContext(), "45g2gql9ay4a2blu55uk1628", new DefaultApplicationCallEventListener());
-CallOptions callOptions = CallOptions.builder().video(true).build();
-ApplicationCall applicationCall = InfobipRTC.callApplication(callApplicationRequest, callOptions);
-```
-
-\
-\
-<a name="get-active-application-call"></a>
-
-## `static ApplicationCall getActiveApplicationCall()` <img src="https://img.shields.io/badge/-Calls-orange" />
-
-### Description
-
-Get currently active application call if exists.
-
-### Arguments
-
-- `none`
-
-### Returns
-
-- [`ApplicationCall`](./ApplicationCall) - Instance of the currently active application call. `null` if there is no active application call.
-
-### Example
-
-```java
-ApplicationCall activeApplicationCall = InfobipRTC.getActiveApplicationCall();
-```
-
-<a name="register-for-active-connection-application"></a>
-
-## `static registerForActiveConnection(token, context, incomingApplicationCallEventListener)` <img src="https://img.shields.io/badge/-Calls-orange" />
-
-### Description
-
-Starts listening for incoming application calls using active WebSocket connection to Infobip WebRTC platform.
-
-### Arguments
-
-- `token`: [`String`](https://developer.android.com/reference/java/lang/String) - Authentication token generated by
-  client's app via Infobip's
-  [HTTP /webrtc/1/token](https://www.infobip.com/docs/api#channels/webrtc/generate-webrtc-token) endpoint.
-- `context`: [`Context`](https://developer.android.com/reference/android/content/Context) - Instance of
-  the `android.content.Context` class.
-- `incomingApplicationCallEventListener`: [`IncomingApplicationCallEventListener`](./IncomingApplicationCallEventListener) - Interface defining method
-  that will be executed once an incoming application call event is received.
-
-### Returns
-
-- `none`
-
-### Example
-
-```java
-String token = obtainToken();
-InfobipRTC.registerForActiveConnection(
-    token,
-    getApplicationContext(),
-    new IncomingApplicationCallEventListener() {
-        @Override
-        public void onIncomingApplicationCall(IncomingApplicationCallEvent incomingApplicationCallEvent) {
-            IncomingApplicationCall incomingApplicationCall = incomingApplicationCallEvent.getIncomingApplicationCall();
-            Log.d("WebRTC", "Received incoming call from:  " + incomingApplicationCall.from());
-            incomingApplicationCall.setEventListener(new DefaultApplicationCallEventListener());
-            incomingApplicationCall.accept(); // or incomingApplicationCall.decline();
-        }
-    }
-);
-```
-
-<a name="is-incoming-application-call"></a>
-
-## `static isIncomingApplicationCall(payload)` <img src="https://img.shields.io/badge/-Calls-orange" />
-
-### Description
-
-Check if received push notification is an incoming application call.
-
-### Arguments
-
-- `payload`: [`Map<String, String>`](https://developer.android.com/reference/java/util/Map) - Payload received in push
-  notification.
-
-### Returns
-
-- [`boolean`](https://developer.android.com/reference/java/lang/Boolean) - `true` if push notification contains incoming
-  application call data, otherwise `false`.
-
-### Example
-
-```java
-class FcmService extends FirebaseMessagingService {
-    @Override
-    public void onMessageReceived(RemoteMessage remoteMessage) {
-        Map<String, String> payload = remoteMessage.getData();
-        if (InfobipRTC.isIncomingApplicationCall(payload)) {
-            // handle incoming application call (see 'handleIncomingApplicationCall' method)
-        }
-    }
-}
-```
-
-<a name="handle-incoming-application-call"></a>
-
-## `static handleIncomingApplicationCall(payload, context, incomingApplicationCallEventListener)` <img src="https://img.shields.io/badge/-Calls-orange" />
-
-### Description
-
-Handle received push notification with InfobipRTC in order to receive an incoming application call. You should
-use [`FirebaseMessagingService`](https://firebase.google.com/docs/reference/android/com/google/firebase/messaging/FirebaseMessagingService)
-to listen for push notifications. Upon receiving a message, make sure to check the message type before calling this
-method.
-
-### Arguments
-
-- `payload`: [`Map<String, String>`](https://developer.android.com/reference/java/util/Map) - Payload received in push
-  notification.
-- `context`: [`Context`](https://developer.android.com/reference/android/content/Context) - Instance of
-  the `android.content.Context` class.
-- `incomingApplicationCallEventListener`: [`IncomingApplicationCallEventListener`](./IncomingApplicationCallEventListener) - Interface defining method
-  that will be executed once an incoming application call event is received.
-
-### Returns
-
-- `none`
-
-### Example
-
-```java
-class FcmService extends FirebaseMessagingService {
-    @Override
-    public void onMessageReceived(RemoteMessage remoteMessage) {
-        Map<String, String> payload = remoteMessage.getData();
-        if (InfobipRTC.isIncomingApplicationCall(payload)) {
-            InfobipRTC.handleIncomingApplicationCall(
-                    payload,
-                    getAplicationContext(),
-                    new IncomingApplicationCallEventListener() {
-                        @Override
-                        public void onIncomingApplicationCall(IncomingApplicationCallEvent incomingApplicationCallEvent) {
-                            IncomingApplicationCall incomingApplicationCall = incomingApplicationCallEvent.getIncomingApplicationCall();
-                            Log.d("WebRTC", "Received an incoming application call from:  " + incomingApplicationCall.from());
-                            incomingApplicationCall.setEventListener(new DefaultApplicationCallEventListener());
-                            incomingApplicationCall.accept(); // or incomingApplicationCall.decline();
-                        }
-                    }
-            );
-        }
-    }
-}
 ```

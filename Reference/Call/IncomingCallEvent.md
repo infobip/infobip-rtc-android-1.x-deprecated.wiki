@@ -1,6 +1,8 @@
 - [`IncomingCall getIncomingCall()`](#get-incoming-call)
 - [`Map<String, String> getCustomData()`](#get-custom-data)
 
+\
+\
 <a name="get-incoming-call"></a>
 
 ## `getIncomingCall()`
@@ -26,6 +28,8 @@ IncomingCallEventListener incomingCallEventListener = incomingCallEvent -> {
 };
 ```
 
+\
+\
 <a name="get-custom-data"></a>
 
 ## `getCustomData()`

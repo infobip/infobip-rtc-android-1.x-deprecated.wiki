@@ -1,5 +1,7 @@
 - [`ConferenceUser getUser()`](#get-user)
 
+\
+\
 <a name="get-user"></a>
 
 ## `getUser()`

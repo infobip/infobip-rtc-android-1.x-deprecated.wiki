@@ -1,6 +1,8 @@
 - [`void addSink(VideoRenderer videoRenderer)`](#add-sink)
 - [`void removeSink(VideoRenderer videoRenderer)`](#remove-sink)
 
+\
+\
 <a name="add-sink"></a>
 
 ## `addSink(VideoRenderer videoRenderer)`
@@ -17,6 +19,8 @@ Add a video renderer to get video from the video track in `proxy` field.
 
 - `none`
 
+\
+\
 <a name="remove-sink"></a>
 
 ## `removeSink(VideoRenderer videoRenderer)`

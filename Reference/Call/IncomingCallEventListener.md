@@ -1,4 +1,5 @@
 - [`void onIncomingCall(IncomingCallEvent incomingCallEvent)`](#on-incoming-call)
+
 \
 \
 <a name="on-incoming-call"></a>

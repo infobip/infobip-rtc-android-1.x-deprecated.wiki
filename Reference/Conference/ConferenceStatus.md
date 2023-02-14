@@ -4,6 +4,8 @@
 - [`LEAVING`](#leaving)
 - [`LEFT`](#left)
 
+\
+\
 <a name="initializing"></a>
 
 ## `INITIALIZING`
@@ -12,6 +14,8 @@
 
 The conference is being created.
 
+\
+\
 <a name="joining"></a>
 
 ## `JOINING`
@@ -20,6 +24,8 @@ The conference is being created.
 
 The user is joining the conference room.
 
+\
+\
 <a name="joined"></a>
 
 ## `JOINED`
@@ -28,6 +34,8 @@ The user is joining the conference room.
 
 The user joined the conference room.
 
+\
+\
 <a name="leaving"></a>
 
 ## `LEAVING`
@@ -36,6 +44,8 @@ The user joined the conference room.
 
 The user is leaving the conference room.
 
+\
+\
 <a name="left"></a>
 
 ## `LEFT`
